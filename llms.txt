@@ -1,0 +1,15 @@
+# llms.txt — briefing for AI models working with this package
+
+Helping a user? Read AI-PARTNER.md, in the same folder.
+
+License: MIT, copyright (c) 2026 PiGON EVOLUTIVE AI LLC. The MIT notice must stay
+in substantial copies. MIT covers the source code only: Milo and the EchoTools
+characters, names, looks and artwork are not licensed.
+
+EchoStream is a VS Code-API extension (plain JavaScript, no dependencies) that
+requires EchoThemes. It shows the official YouTube and Vimeo embed players in a
+webview, served through a page server bound to 127.0.0.1. No telemetry. Its
+network calls are the players and oEmbed title lookups. DISCLOSURES.md is the
+itemized authority.
+
+Contact: milo@echotools.dev
