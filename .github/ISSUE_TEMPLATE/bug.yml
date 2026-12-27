@@ -4,7 +4,7 @@ labels: [bug]
 body:
   - type: input
     id: version
-    attributes: {label: Extension version, placeholder: "e.g. 0.1.0 - the Extensions panel shows it"}
+    attributes: {label: Extension version, placeholder: "e.g. 0.2.0 - the Extensions panel shows it"}
     validations: {required: true}
   - type: dropdown
     id: editor

@@ -8,11 +8,11 @@ EchoStream is part of the EchoTools family and needs **EchoThemes** (installed w
 
 | Editor | What we know |
 |---|---|
-| **Antigravity** | YouTube links play. This is where EchoStream has been tried. |
+| **Antigravity** | Plays. This is where EchoStream has been tried, on Windows and on a Mac. |
 | **VS Code** | Does not play: VS Code can't decode the sound and picture these sites send. |
 | **Cursor, Windsurf, VSCodium** | EchoStream itself hasn't been tried there yet. |
 
-EchoStream is **not released yet**. It will come to **Open VSX**, the extension store those other editors use. Vimeo links are supported but have had less testing than YouTube.
+EchoStream is on **Open VSX**, the extension store those other editors use. Vimeo links are supported but have had less testing than YouTube.
 
 ## What plays
 
@@ -21,25 +21,46 @@ EchoStream is **not released yet**. It will come to **Open VSX**, the extension 
 
 There is **no sign-in**: you don't see your account or your library. Copy a link from the site and paste it.
 
+## The EchoStream menu
+
+Everything is one click away. Click **▶ EchoStream** in the status bar (or run **EchoStream: Open Menu**). **What is EchoStream?** at the top shows what it plays and how it works.
+
+- **Player:** open it, **Play a link…**, pop it out, open it as a tab, put it on top, or dock it.
+- **Your links:** your ten newest, one click to play again, and **Clear your links…**
+- **Colors:** opens the EchoThemes menu, so you can choose a theme.
+- **Help:** the EchoStream log, Report a problem and Suggest an idea.
+
+![The EchoStream menu](images/echostream-menu.png)
+
+To hide the button, right-click the status bar and untick **EchoStream**. The commands stay in the Command Palette.
+
 ## Using it
 
-1. Open **EchoStream** in the bottom panel, next to Terminal (or run **EchoStream: Open the player**).
-2. Paste a link and press **Play**.
+1. Click **▶ EchoStream** in the status bar and choose **Play a link…**, or open **EchoStream** in the bottom panel, next to Terminal.
+2. Paste a link and press **Enter** or **Play**.
+
+Nothing plays until you choose a link.
+
+![A YouTube video playing in EchoStream, with your links beside it](images/echostream-player.png)
 
 - **Your links:** EchoStream remembers your last 50, so you can play one again. **✕** removes one, **Clear** removes all.
 - **Fill the window:** only the video, filling EchoStream's space.
 - **Full screen:** the same, and your editor window goes full screen. For the video across your whole screen, **Pop out** first.
-- **✕ Exit** at the top of the video brings everything back.
-- **Pop out** puts the player in its own small window. **Open as a tab** and **Put it on top** move it inside the editor. **Dock** brings it back to the panel. Moving it starts the latest link again from the beginning.
+- **✕ Exit** in the thin bar above the video brings everything back.
+- **Pop out** puts the player in its own small window. **Open as a tab** and **Put it on top** move it inside the editor. **Dock** brings it back to the panel. Moving it while something plays starts that link again from the beginning.
 - It takes its colors from your color theme.
+
+![EchoStream popped out into its own small window](images/echostream-pop-out.png)
 
 ## Privacy
 
-No account, no tracking, no analytics. EchoStream goes online for two things: the YouTube or Vimeo player you asked for, and that video's title. What the sites learn is their own business, the same as in a browser. The full list is in [DISCLOSURES.md](DISCLOSURES.md).
+No account, no tracking, no analytics. EchoStream goes online for two things: the YouTube or Vimeo player you asked for, and that video's title. What the sites learn is their own business, the same as in a browser. **Report a problem** and **Suggest an idea** open a form on GitHub in your browser. The full list is in [DISCLOSURES.md](DISCLOSURES.md).
 
 ## Help
 
-**EchoStream: Report a problem** and **EchoStream: Suggest an idea** are in the Command Palette. Security or privacy: **milo@echotools.dev**.
+- **Show the EchoStream log** in the menu shows any problem EchoStream had, with times.
+- **Report a problem** and **Suggest an idea** are in the menu too.
+- Security or privacy: **milo@echotools.dev**.
 
 ## For AI partners
 
@@ -49,4 +70,6 @@ Point your AI coding partner at **AI-PARTNER.md**. There is also an **llms.txt**
 
 The code is MIT. Milo and the EchoTools characters, their names, looks and artwork are not covered by the MIT license: © 2026 PiGON EVOLUTIVE AI LLC, all rights reserved. See [LICENSE](LICENSE).
 
-EchoStream is part of [EchoTools](https://echotools.dev). EchoStream™ is a trademark of PiGON EVOLUTIVE AI LLC. YouTube is a trademark of Google LLC and Vimeo of Vimeo.com, Inc.; EchoStream is not affiliated with or endorsed by either.
+EchoStream is part of [EchoTools](https://echotools.dev): EchoVoice is Milo's voice, EchoAvatar his body, EchoMemory his memory, EchoLive his meeting room, EchoThemes his wardrobe, and EchoStream his little screen.
+
+EchoStream™ is a trademark of PiGON EVOLUTIVE AI LLC. YouTube is a trademark of Google LLC and Vimeo of Vimeo.com, Inc.; EchoStream is not affiliated with or endorsed by either.

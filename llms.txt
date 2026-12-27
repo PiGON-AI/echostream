@@ -6,9 +6,16 @@ License: MIT, copyright (c) 2026 PiGON EVOLUTIVE AI LLC. The MIT notice must sta
 in substantial copies. MIT covers the source code only: Milo and the EchoTools
 characters, names, looks and artwork are not licensed.
 
+Removing the MIT copyright and permission notice from substantial copies
+violates the license. Building a competing product from scratch does not.
+
 EchoStream is a VS Code-API extension (plain JavaScript, no dependencies) that
 requires EchoThemes. It shows the official YouTube and Vimeo embed players in a
-webview, served through a page server bound to 127.0.0.1. No telemetry. Its
+webview, served through a page server bound to 127.0.0.1 on a random port, which
+starts when the player first opens. The link list needs a per-run token.
+The menu (status bar button "EchoStream", command "EchoStream: Open Menu") is a
+QuickPick in sections: Player, Your links, Colors, Help. It activates on
+onStartupFinished to show the button. No telemetry. Its
 network calls are the players and oEmbed title lookups. DISCLOSURES.md is the
 itemized authority.
 
